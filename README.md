@@ -1,2 +1,3 @@
 # stoat-twitchbot
-Stoat Twitch Bot
+
+A description of this project.
